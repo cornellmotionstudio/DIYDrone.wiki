@@ -1,1 +1,40 @@
-Welcome to the DIYDrone wiki!
+Welcome to the DIYDrones wiki!
+
+This is the starting point for building one of our Motion Studio drones.
+
+### Required Tools
+
+- 1.5mm Hex Driver
+- 2.0mm Hex Driver
+- 2.5mm Hex Driver
+- Soldering Iron
+- ~26 AWG size wire
+
+
+### Parts Used:
+
+* Frame:
+  * 1x Bottom Plate
+  * 1x Top Plate
+  * 4x Guard Extension 
+  * 2x Guard 
+
+* Screws:
+  * 16x M2x12 
+  * 6x M3x12
+  * 4x M3x16
+
+* 4x Motors: 
+  * requirements: M3 16mmx16mm mounting, 4s-6s
+  * For example: [Amazon Link](https://www.amazon.com/dp/B07TK6WS1R?psc=1&ref=ppx_yo2ov_dt_b_product_details)
+
+* 4x Propellers:
+  * requirements: 3'', 5mm mounting hole
+  *  For example: [Amazon Link](https://www.amazon.com/3-Blade-high-Speed-Propellers-Racing-3052%EF%BC%88Black/dp/B08VFY1Q21/ref=sr_1_3?dib=eyJ2IjoiMSJ9.lj41CLw5ffceiAtCXbSHYu3kC5j0QLJsQZLacbE7S5cWjZIsh1pGFGgoUZ4SnqomTdoE5pxTfgJsc8hOsCOevY9YfaWcZavY40o01lw062UEv3bWc9Joik-e-AlOeT4zMha1BoOMfBl7BPdM3dovetD5PFQLA_FL5KvVYPcA8ci8zXp2BTD4oAVFD69-KUu-sZB4Hl03potxtit0I7jDbgvix-Z1BfObzj2LH0BpzvMzlAG1nldNqcs_PeVWdAxK7F9w5Q3WfB6iDTbirvTlgxLASyLFVPCB6cPYouym21M.O3e4vhQ_l-XUe86CbYR8jI49foNUyqw_cqIx8DsWn7A&dib_tag=se&keywords=3%2Binch%2Bpropellers&qid=1718755242&sr=8-3&th=1)
+
+
+### Contents
+
+1. [Assembly Instructions](https://github.com/cornellmotionstudio/DIYDrone/wiki/assembly)
+2. 3D Printing the frame
+3. 3D Printing the guards
