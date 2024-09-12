@@ -36,5 +36,5 @@ This is the starting point for building one of our Motion Studio drones.
 ### Contents
 
 1. [Assembly Instructions](https://github.com/cornellmotionstudio/DIYDrone/wiki/assembly)
-2. 3D Printing the frame
-3. 3D Printing the guards
+2. 3D Printing the Frame
+3. 3D Printing the Guards
