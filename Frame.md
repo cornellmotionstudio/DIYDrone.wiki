@@ -1,14 +1,21 @@
 # 3D Printing the frame
 
-
-TODO: add material and printer configs
-
 <p align="center">
 <img width="600" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/MotionStudioCornell/JacksonDrone/assets/39002684/b619894c-2fd6-4080-b472-49205f318ff9">
 </p>
 
+**Required Filament**:
+- PC (polycarbonate), [here's](https://www.amazon.com/Polymaker-Filament-1-75mm-Polycarbonate-Cardboard/dp/B09KLCMGKC/ref=sr_1_2?crid=2HMZ9W7MNZK4V&dib=eyJ2IjoiMSJ9.C551KuWoa71hHY7rQXNUjz4Cm3vMalMh8PlNPLDJ3z4XGGtL1S6yz-nnMSJMiWwe-IpxNZSgohL1XrQa3I8IJGlCw68vRhH__OhrXUjjSEkCnyzp26UsX4wnZfwlyh-0Q3sGkiA_pLPWX6FcDQo73naCzf59aMYc5zl5D9R6JBbENi9rn6vEDprRgk34F1mN7eiUyHAkUoqhLu7kSSOCJWeBwxzOQuzCo2EdGap0yrQ.jx60742C-57vc8ZXq9Cd0crQmh3Kr64rOSDRnD8B_iI&dib_tag=se&keywords=polymaker+polycarbonate&qid=1726366550&sprefix=polymaker+polycarbona%2Caps%2C108&sr=8-2) the one we used in particular.
+- It is ***vital to ensure that the filament is properly dried***, and kept in a dry environment as PC has a tendency to absorb moisture from it surroundings that will affect the final print quality and lead to bubbling noises coming from the printer as the water vapor is vaporized.
+
+There are Prusa Slicer files directly for the Guards for both a 0.4mm and 0.6mm nozzle for a Prusa Mini 3D printer [folder](https://github.com/cornellmotionstudio/DIYDrone/tree/master/frame/prusa_slicer_project). 
+
+It's a simple as opening up the file with Prusa Slicer, pressing the "Slice Now" button and saving the resulting output to a USB drive that is then going to be used by the printer. Here's a [useful reference](https://help.prusa3d.com/article/first-print-with-prusaslicer_1753) from Prusa themselves in case any issues arise. 
+
+> Note: Most printers typically use a 0.4mm nozzle, but we upgraded our printer here to use a 0.6mm nozzle as this more than doubles the print speed.
+
 # .STL Files
-Unless you want to modify the original design, you can safely download the `.stl` files and 3d print them. They are in [this folder](https://github.com/MotionStudioCornell/JacksonDrone/tree/master/frame).
+Unless you want to modify the original design, you can safely download the `.stl` files and 3d print them. They are in [this folder](https://github.com/MotionStudioCornell/DIYDrone/tree/master/frame).
 
 # CAD File
 The CAD files are available on as web-based CAD software "Onshape": [Link](https://cad.onshape.com/documents/d552e541a16f5df9d430ab8f/w/e23ab5aecdcf0e0d958a2afe/e/92d923af0c8ce04db8e9cf17)
