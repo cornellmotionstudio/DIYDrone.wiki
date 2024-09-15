@@ -7,4 +7,8 @@
 
 [Here](https://cad.onshape.com/documents/7de229710a5769dcea70d33f/w/a361731c2e298d2c6e283035/e/6aab78923736995bb8b96cf8?renderMode=0&uiState=66e60f9c08b48b57511e43ed) is the OnShape file if you would like to edit it
 
-There are Prusa Slicer files directly for the Guards for both a 0.4mm and 0.6mm nozzle for a Prusa Mini 3D printer [folder](https://github.com/cornellmotionstudio/DIYDrone/tree/master/frame/prusa_slicer_project). Most printers typically use a 0.4mm nozzle, but we upgraded our printer here to use a 0.6mm nozzle as this more than doubles the print speed.
+There are Prusa Slicer files directly for the Guards for both a 0.4mm and 0.6mm nozzle for a Prusa Mini 3D printer [folder](https://github.com/cornellmotionstudio/DIYDrone/tree/master/frame/prusa_slicer_project). 
+
+It's a simple as opening up the file with Prusa Slicer, pressing the "Slice Now" button and saving the resulting output to a USB drive that is then going to be used by the printer. Here's a [useful reference](https://help.prusa3d.com/article/first-print-with-prusaslicer_1753) from Prusa themselves in case any issues arise. 
+
+> Note: Most printers typically use a 0.4mm nozzle, but we upgraded our printer here to use a 0.6mm nozzle as this more than doubles the print speed.
