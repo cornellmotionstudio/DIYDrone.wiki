@@ -1,1 +1,1 @@
- [!NOTE]  The following instructions are written for Windows
+> [!NOTE]  The following instructions are written for Windows
