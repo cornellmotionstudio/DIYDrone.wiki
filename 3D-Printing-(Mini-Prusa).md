@@ -5,48 +5,48 @@
    * When installing make sure to also select the drivers when it asks
 * __Step 2:__ Open Prusa Slicer
    * PrusaSlicer - Configuration Assistant will pop up
-![Prusa config windo](https://media.github.coecis.cornell.edu/user/17502/files/18343ffc-7d1b-4e69-acdc-9f73147f92c0)
+![Prusa config windo](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image01.png)
 
    * Click Next 3 times
    * Prusa Research FFF Technology Printers will pop up
-![Prusa Research FFF](https://media.github.coecis.cornell.edu/user/17502/files/011729f3-3db1-4022-834e-ff54f42dadac)
+![Prusa Research FFF](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image02.png)
 
    * Unselect the first printer & Scroll down to the "MINI Family" 
-![Prusa Unselect](https://media.github.coecis.cornell.edu/user/17502/files/43aefa27-e78d-4850-9bb9-162da99375b6)
+![Prusa Unselect](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image03.png)
 
    * Select the 0.4mm nozzle on the Original Prusa MINI & MINI+ (NOT the input shaper)
-![Prusa Select Mini](https://media.github.coecis.cornell.edu/user/17502/files/4af4b440-6825-4070-8831-76e47cdfa9d8)
+![Prusa Select Mini](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image04.png)
 
    * Click "Finish"
 ## Prusa Slicing Steps:
 * __Step 1:__ Download .STL file you want to print
 * __Step 2:__ Select "Plater" (Top options bar) 
-![Prusa Plater](https://media.github.coecis.cornell.edu/user/17502/files/27289ba0-4040-426e-aab5-0f2bfae4a4b0)
+![Prusa Plater](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image05.png)
 
 * __Step 3:__ Click on the box with a + sign (Top of screen)
-![Prusa Plus box](https://media.github.coecis.cornell.edu/user/17502/files/3daadbb4-4424-4054-aad3-824a09373511)
+![Prusa Plus box](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image06.png)
 
 * __Step 4:__ Select your .STL file
 * __Step 5:__ Rotate your part so that it is in the orientation that will make it print best (usually the orientation that has the most surface area on the plate)
    * You can rotate using the rotation box on the left OR using the "Rotate (relative)" OR Place on face (select the largest face and it will snap to the bottom)
-![Prusa Rotate box](https://media.github.coecis.cornell.edu/user/17502/files/ef24bd04-7647-486b-97c7-eb5f911a38b7)
-![Prusa Rotate Relative](https://media.github.coecis.cornell.edu/user/17502/files/30fd154e-a311-4a09-9bb6-dc73a81ada81)
-![Prusa Face to plate](https://media.github.coecis.cornell.edu/user/17502/files/38d1b0ac-477c-415e-a0fd-1cb9e2476079)
+![Prusa Rotate box](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image07.png)
+![Prusa Rotate Relative](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image08.png)
+![Prusa Face to plate](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image09.png)
 
 * __Step 6:__ Choose your infill (15% should work) 
-![Prusa Infill](https://media.github.coecis.cornell.edu/user/17502/files/aeec10fa-38cd-4290-a722-9c42e32a36af)
+![Prusa Infill](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image10.png)
 
 * __Step 7:__ Choose supports, if needed (you usually wont need supports for flat parts)
-![Prusa Supports](https://media.github.coecis.cornell.edu/user/17502/files/4d41b76c-dc7e-44d6-967b-cf1648d751ef)
+![Prusa Supports](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image11.png)
 
 * __Step 8:__ Choose Filament Type (correct filament depends on the part you are printing)
-![Prusa Filament](https://media.github.coecis.cornell.edu/user/17502/files/ccf09bd2-ad31-468f-834b-3e80e6a64b12)
+![Prusa Filament](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image12.png)
 
 * __Step 9:__ Choose Printer ("Original Prusa MINI & MINI+")
-![Prusa Printer](https://media.github.coecis.cornell.edu/user/17502/files/fbeec97e-0e37-43b0-b474-416429215f8d)
+![Prusa Printer](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image13.png)
 
 * __Step 10:__ Choose Print Settings (0.15mm QUALITY works well)
-![Prusa Print Setting](https://media.github.coecis.cornell.edu/user/17502/files/62b9bce6-1ccf-49e9-be23-21187e592eb5)
+![Prusa Print Setting](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image14.png)
 
 
 * __Step 11:__ Select "Slice Now" (Bottom right screen)
