@@ -8,46 +8,45 @@
 
 <img width="800" alt="Screenshot 2024-09-28 at 3 51 45 PM" src="https://github.com/user-attachments/assets/82d90ff7-654d-4665-a34a-3f3c3a8084ab">
 
-Click the next button to advance to the next screen.
+**Step 3:** Click the next button to advance to the next screen.
 
 <img width="800" alt="Screenshot 2024-09-28 at 3 51 48 PM" src="https://github.com/user-attachments/assets/b166a4fc-b2b4-4f16-a846-00e63163e70b">
 
-The login is not a required step and can be skipped. 
+**Step 4:** The login is not a required step and can be skipped. 
 
 <img width="800" alt="Screenshot 2024-09-28 at 3 51 51 PM" src="https://github.com/user-attachments/assets/0765cfdf-e373-4978-bfde-104b650c2c39">
 
-Only leave the FFF printer box checked. The term "FFF printer" refers to a type of 3D printer, such as the Prusa Mini, that uses Fused Filament Fabrication (FFF) technology.
+**Step 5:** Only leave the FFF printer box checked. The term "FFF printer" refers to a type of 3D printer, such as the Prusa Mini, that uses Fused Filament Fabrication (FFF) technology.
 
 <img width="800" alt="Screenshot 2024-09-28 at 3 52 37 PM" src="https://github.com/user-attachments/assets/1ae993b3-d723-4f76-acaf-fbee83dd40e8">
 
-Scroll down and select the Prusa Mini printer with input shaper, as this will increase the printer speed. Check the 0.6mm nozzle option, as this is the nozzle that we currently have installed on the printer rather than the standard 0.4mm nozzle. 
+**Step 6:** Scroll down and select the Prusa Mini printer with input shaper, as this will increase the printer speed. Check the 0.6mm nozzle option, as this is the nozzle that we currently have installed on the printer rather than the standard 0.4mm nozzle. 
 
 > This nozzle option was installed to nearly double print speed as more material can flow.
 
 <img width="800" alt="Screenshot 2024-09-28 at 3 52 41 PM" src="https://github.com/user-attachments/assets/361dbd92-07fc-490a-a2d3-2aba81dc0b68">
 
-Skip the create a custom printer setup.
+**Step 7:** Skip the create a custom printer setup.
 
 <img width="800" alt="Screenshot 2024-09-28 at 4 04 38 PM" src="https://github.com/user-attachments/assets/3154b771-8be2-4340-93f2-206f3f0e2701">
 
-Next, in the filament profiles be sure to select the **Prusament PC Blend**, **Generic PETG**, **Generic PLA**, and **SainSmart TPU**.
+**Step 8:** Next, in the filament profiles be sure to select the **Prusament PC Blend**, **Generic PETG**, **Generic PLA**, and **SainSmart TPU**.
 
 <img width="800" alt="Screenshot 2024-09-28 at 4 05 01 PM" src="https://github.com/user-attachments/assets/66c0d728-512e-463d-8976-6fb3fedcdfa4">
 
-Leave the automatic updates and profile configuration boxes on their default values.
+**Step 9:** Leave the automatic updates and profile configuration boxes on their default values.
 
 <img width="800" alt="Screenshot 2024-09-28 at 4 05 05 PM" src="https://github.com/user-attachments/assets/c37ca5a1-3ec6-4799-9c3e-a7ca8ae27488">
 
-Leave the download from configurator checkbox also checked.
+**Step 10:** Leave the download from configurator checkbox also checked.
 
 <img width="800" alt="Screenshot 2024-09-28 at 4 05 27 PM" src="https://github.com/user-attachments/assets/a704c7f2-d674-4fb0-b49e-30d1f284da85">
 
-Leave this option also by default.
+**Step 11:** Leave this option also by default.
 
 <img width="800" alt="Screenshot 2024-09-28 at 4 05 35 PM" src="https://github.com/user-attachments/assets/8596d820-9cba-4ff2-af24-e0a718d97675">
 
-Leave the view mode by default at Simple Mode.
-
+**Step 12:** Leave the view mode by default at Simple Mode.
 
    * Click Next 3 times
    * Prusa Research FFF Technology Printers will pop up
