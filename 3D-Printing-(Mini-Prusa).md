@@ -1,56 +1,93 @@
-> The following instructions are written for MacOS, but have also been verified to work with Windows and Linux.
+# 3D Printing on the Prusa Mini
+
+<img width="400" alt="Prusa Mini Image" src="https://github.com/user-attachments/assets/fdbcbe2d-5736-4abc-8c60-ce4804e8b881">
+
+> [!NOTE]  
+> Highlights information that users should take into account, even when skimming.
+
+> [!TIP]
+> Optional information to help a user be more successful.
+
+> [!IMPORTANT]  
+> Crucial information necessary for users to succeed.
+
+> [!WARNING]  
+> Critical content demanding immediate user attention due to potential risks.
+
+> [!CAUTION]
+> Negative potential consequences of an action.
 
 ## Prusa Software Setup:
-* __Step 1:__ Download [Prusa Slicer Software](https://www.prusa3d.com/page/prusaslicer_424/)
-   * When installing make sure to also select the drivers when it asks
-* __Step 2:__ Open Prusa Slicer
-   * PrusaSlicer - Configuration Assistant will pop up
+
+> [!NOTE]  
+> The following instructions are written for MacOS, but have also been verified to work with Windows and Linux.
+
+__Step 1:__ Download [Prusa Slicer](https://www.prusa3d.com/page/prusaslicer_424/)
+> [!NOTE]  
+> When installing on a Windows machine, make sure to also install the drivers.
+
+__Step 2:__ Open Prusa Slicer: the `Prusa Slicer - Configuration Assistant` will pop up as shown below
 
 <img width="800" alt="Screenshot 2024-09-28 at 3 51 45 PM" src="https://github.com/user-attachments/assets/82d90ff7-654d-4665-a34a-3f3c3a8084ab">
 
-- **Step 3:** Click the next button to advance to the next screen.
+**Step 3:** Click the `next` button to advance to the next screen.
 
 <img width="800" alt="Screenshot 2024-09-28 at 3 51 48 PM" src="https://github.com/user-attachments/assets/b166a4fc-b2b4-4f16-a846-00e63163e70b">
 
-- **Step 4:** The login is not a required step and can be skipped. 
+**Step 4:** The login is not a required step and can be skipped. Advance to the next screen.
 
 <img width="800" alt="Screenshot 2024-09-28 at 3 51 51 PM" src="https://github.com/user-attachments/assets/0765cfdf-e373-4978-bfde-104b650c2c39">
 
-- **Step 5:** Only leave the FFF printer box checked. The term "FFF printer" refers to a type of 3D printer, such as the Prusa Mini, that uses Fused Filament Fabrication (FFF) technology.
+**Step 5:** After only leaving the `Prusa FFF` printer box checked, advance to the next screen. 
+
+> [!Tip]
+> The term **FFF printer** refers to a type of 3D printer, such as the Prusa Mini, that uses Fused Filament Fabrication (FFF) technology.
 
 <img width="800" alt="Screenshot 2024-09-28 at 3 52 37 PM" src="https://github.com/user-attachments/assets/1ae993b3-d723-4f76-acaf-fbee83dd40e8">
 
-- **Step 6:** Unselect the first printer & Scroll down to the "MINI Family". Select the Prusa Mini printer with input shaper, as this will increase the printer speed. Check the 0.6mm nozzle option, as this is the nozzle that we currently have installed on the printer rather than the standard 0.4mm nozzle. 
+**Step 6:** Unselect the printer that is initially selected in the beginning & scroll down to the `MINI Family`. Select the `Original Prusa MINI & MINI+ Input Shaper` and check the `0.6mm nozzle` option, as this is the nozzle that we currently have installed on the printer. 
 
-> This nozzle option was installed to nearly double print speed as more material can flow.
+> [!Tip]
+> The **0.6mm nozzle** option was installed as opposed to the conventional 0.4mm nozzle to more than double print speed as more material can flow thus less layers, or printer motions are required per part.
+
+> [!Tip]
+> **Input shaping** optimizes printer movements by adjusting the timing of motor commands to reduce vibrations, which greatly increases print speed by allowing faster accelerations and decelerations without sacrificing print quality.
 
 <img width="800" alt="Screenshot 2024-09-28 at 3 52 41 PM" src="https://github.com/user-attachments/assets/361dbd92-07fc-490a-a2d3-2aba81dc0b68">
 
-- **Step 7:** Skip the create a custom printer setup.
+**Step 7:** Skip the create a custom printer setup by advancing to the next screen.
 
 <img width="800" alt="Screenshot 2024-09-28 at 4 04 38 PM" src="https://github.com/user-attachments/assets/566287ef-2cda-40b9-8503-8a901b3f58ea">
 
-- **Step 8:** Next, in the filament profiles be sure to select the **Prusament PC Blend**, **Generic PETG**, **Generic PLA**, and **SainSmart TPU**.
+**Step 8:** In the filament profiles be sure to select the `Prusament PC Blend`, `Generic PETG`, `Generic PLA`, and `SainSmart TPU` as these are the materials (filaments) we will be using to print the drone components with.
+
+> [!Tip]
+> **Filaments** are the plastic material that the printer uses that looks like a roll of string and has a diameter of 1.75mm. This material is melted by the nozzle and laid down layer by lower, this is how the printer makes 3D objects. 
+> - **Polycarbonate (PC)** is a strong, impact-resistant thermoplastic with high temperature tolerance and excellent layer adhesion, making it suitable for durable, functional parts that can withstand demanding conditions such a the frame of a drone.
+> - **Thermoplastic Polyurethane (TPU)** is a flexible and elastic material that provides excellent abrasion resistance and impact strength, making it ideal for creating rubber-like parts such as ducts for the drone.
+> - **Polylactic Acid (PLA)** is a biodegradable and easy-to-print thermoplastic known for its low warping, excellent detail, and a wide range of vibrant colors, making it ideal for beginners and aesthetic prints.
+> - **Polyethylene Terephthalate Glycol (PETG)** combines the ease of printing of PLA with a good degree of strength and durability, offering good chemical resistance, flexibility, and a glossy finish.
+
 
 <img width="800" alt="Screenshot 2024-09-28 at 4 05 01 PM" src="https://github.com/user-attachments/assets/f6eb7ec8-6b93-452f-b09d-e049be557894">
 
-- **Step 9:** Leave the automatic updates and profile configuration boxes on their default values.
+**Step 9:** Leave the automatic updates and profile configuration boxes at their default values.
 
 <img width="800" alt="Screenshot 2024-09-28 at 4 05 05 PM" src="https://github.com/user-attachments/assets/848be16d-0a32-45c0-8d94-9c8a5c026025">
 
-- **Step 10:** Leave the download from configurator checkbox also checked.
+**Step 10:** Leave the download from configurator checkbox also checked at its default value.
 
 <img width="800" alt="Screenshot 2024-09-28 at 4 05 27 PM" src="https://github.com/user-attachments/assets/91ff5477-7a5e-497f-8771-7b66055288a3">
 
-- **Step 11:** Leave this option also by default.
+**Step 11:** Leave this option turned off as by default.
 
 <img width="800" alt="Screenshot 2024-09-28 at 4 05 35 PM" src="https://github.com/user-attachments/assets/3820f938-9f70-4aff-90b5-7d4be2810fb3">
 
-- **Step 12:** Leave the view mode by default at *Simple Mode* and hit finish to end the setup & configuration steps.
+**Step 12:** Leave the view mode by default at `Simple Mode` and hit finish to end the Prusa Slicer setup.
 
-Now that the PrusaSlicer is open, we can advance onto the next step:
+Now that the Prusa Slicer is open, we can advance onto the next step:
 
-## Prusa Slicing Steps:
+## Prusa Slicer Steps:
 * __Step 1:__ Download .STL file you want to print
 * __Step 2:__ Select "Plater" (Top options bar) 
 ![Prusa Plater](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image05.png)
@@ -86,7 +123,7 @@ Now that the PrusaSlicer is open, we can advance onto the next step:
 * __Step 12:__ Select "Export G-Code" (Bottom right screen)
    * Export the G-Code to the Prusa Flash Drive 
 
-## Prusa 3D Printing 
+## Let's start printing!
 
 * __Step 1:__ Insert flash drive (Back righthand side of the printer)
 * __Step 2:__ Select "Print" (push on the black button)
