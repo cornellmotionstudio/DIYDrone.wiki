@@ -36,15 +36,15 @@ Next, in the filament profiles be sure to select the **Prusament PC Blend**, **G
 
 Leave the automatic updates and profile configuration boxes on their default values.
 
-<img width="1126" alt="Screenshot 2024-09-28 at 4 05 05 PM" src="https://github.com/user-attachments/assets/c37ca5a1-3ec6-4799-9c3e-a7ca8ae27488">
+<img width="800" alt="Screenshot 2024-09-28 at 4 05 05 PM" src="https://github.com/user-attachments/assets/c37ca5a1-3ec6-4799-9c3e-a7ca8ae27488">
 
 Leave the download from configurator checkbox also checked.
 
-<img width="1126" alt="Screenshot 2024-09-28 at 4 05 27 PM" src="https://github.com/user-attachments/assets/a704c7f2-d674-4fb0-b49e-30d1f284da85">
+<img width="800" alt="Screenshot 2024-09-28 at 4 05 27 PM" src="https://github.com/user-attachments/assets/a704c7f2-d674-4fb0-b49e-30d1f284da85">
 
 Leave this option also by default.
 
-<img width="1126" alt="Screenshot 2024-09-28 at 4 05 35 PM" src="https://github.com/user-attachments/assets/8596d820-9cba-4ff2-af24-e0a718d97675">
+<img width="800" alt="Screenshot 2024-09-28 at 4 05 35 PM" src="https://github.com/user-attachments/assets/8596d820-9cba-4ff2-af24-e0a718d97675">
 
 Leave the view mode by default at Simple Mode.
 
