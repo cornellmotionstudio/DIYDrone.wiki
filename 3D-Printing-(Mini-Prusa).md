@@ -28,23 +28,23 @@
 
 **Step 7:** Skip the create a custom printer setup.
 
-<img width="800" alt="Screenshot 2024-09-28 at 4 04 38 PM" src="https://github.com/user-attachments/assets/3154b771-8be2-4340-93f2-206f3f0e2701">
+<img width="800" alt="Screenshot 2024-09-28 at 4 04 38 PM" src="https://github.com/user-attachments/assets/566287ef-2cda-40b9-8503-8a901b3f58ea">
 
 **Step 8:** Next, in the filament profiles be sure to select the **Prusament PC Blend**, **Generic PETG**, **Generic PLA**, and **SainSmart TPU**.
 
-<img width="800" alt="Screenshot 2024-09-28 at 4 05 01 PM" src="https://github.com/user-attachments/assets/66c0d728-512e-463d-8976-6fb3fedcdfa4">
+<img width="800" alt="Screenshot 2024-09-28 at 4 05 01 PM" src="https://github.com/user-attachments/assets/f6eb7ec8-6b93-452f-b09d-e049be557894">
 
 **Step 9:** Leave the automatic updates and profile configuration boxes on their default values.
 
-<img width="800" alt="Screenshot 2024-09-28 at 4 05 05 PM" src="https://github.com/user-attachments/assets/c37ca5a1-3ec6-4799-9c3e-a7ca8ae27488">
+<img width="800" alt="Screenshot 2024-09-28 at 4 05 05 PM" src="https://github.com/user-attachments/assets/848be16d-0a32-45c0-8d94-9c8a5c026025">
 
 **Step 10:** Leave the download from configurator checkbox also checked.
 
-<img width="800" alt="Screenshot 2024-09-28 at 4 05 27 PM" src="https://github.com/user-attachments/assets/a704c7f2-d674-4fb0-b49e-30d1f284da85">
+<img width="800" alt="Screenshot 2024-09-28 at 4 05 27 PM" src="https://github.com/user-attachments/assets/91ff5477-7a5e-497f-8771-7b66055288a3">
 
 **Step 11:** Leave this option also by default.
 
-<img width="800" alt="Screenshot 2024-09-28 at 4 05 35 PM" src="https://github.com/user-attachments/assets/8596d820-9cba-4ff2-af24-e0a718d97675">
+<img width="800" alt="Screenshot 2024-09-28 at 4 05 35 PM" src="https://github.com/user-attachments/assets/3820f938-9f70-4aff-90b5-7d4be2810fb3">
 
 **Step 12:** Leave the view mode by default at Simple Mode.
 
