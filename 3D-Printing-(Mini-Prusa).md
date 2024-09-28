@@ -7,6 +7,11 @@
    * PrusaSlicer - Configuration Assistant will pop up
 ![Prusa config windo](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image01.png)
 
+<img width="902" alt="Screenshot 2024-09-28 at 3 51 45 PM" src="https://github.com/user-attachments/assets/7c9760c5-0f86-4f4b-a2dc-0f7c4e110c03">
+
+
+
+
    * Click Next 3 times
    * Prusa Research FFF Technology Printers will pop up
 ![Prusa Research FFF](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image02.png)
