@@ -80,12 +80,14 @@ Now that the PrusaSlicer is open, we can advance onto the next step:
 * __Step 10:__ Choose Print Settings (0.15mm QUALITY works well)
 ![Prusa Print Setting](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image14.png)
 
-
 * __Step 11:__ Select "Slice Now" (Bottom right screen)
    * If any errors pop up, attempt to fix them & look up on google if you don't know how
+
 * __Step 12:__ Select "Export G-Code" (Bottom right screen)
    * Export the G-Code to the Prusa Flash Drive 
-## Prusa 3-D Printing 
+
+## Prusa 3D Printing 
+
 * __Step 1:__ Insert flash drive (Back righthand side of the printer)
 * __Step 2:__ Select "Print" (push on the black button)
 * __Step 3:__ Select "Tune" (__EXAMPLE FOR PETG__)
