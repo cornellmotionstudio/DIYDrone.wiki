@@ -1,4 +1,4 @@
-> The following instructions are written for MacOS, but have also been verified to work with Windows.
+> The following instructions are written for MacOS, but have also been verified to work with Windows and Linux.
 
 ## Prusa Software Setup:
 * __Step 1:__ Download [Prusa Slicer Software](https://www.prusa3d.com/page/prusaslicer_424/)
