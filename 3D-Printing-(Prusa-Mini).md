@@ -4,21 +4,6 @@
   <img width="400" alt="Prusa Mini Image" src="https://github.com/user-attachments/assets/fdbcbe2d-5736-4abc-8c60-ce4804e8b881">
 </p>
 
-> [!NOTE]  
-> Highlights information that users should take into account, even when skimming.
-
-> [!TIP]
-> Optional information to help a user be more successful.
-
-> [!IMPORTANT]  
-> Crucial information necessary for users to succeed.
-
-> [!WARNING]  
-> Critical content demanding immediate user attention due to potential risks.
-
-> [!CAUTION]
-> Negative potential consequences of an action.
-
 ## Prusa Software Setup:
 
 > [!NOTE]  
@@ -166,7 +151,22 @@ Now that the Prusa Slicer is open, we can advance onto the next step:
 
 <img width="800" alt="Screenshot 2024-09-28 at 8 09 21 PM" src="https://github.com/user-attachments/assets/70974343-f473-43f6-8ff3-e0af20b36997">
 
-**Step 4:** After the files are sliced, the print time and material usage is shown as in the screenshots above. Press on the `Export G-code` button to save the sliced file to the USB drive that will be used with the printer. 
+**Step 4:** After the files are sliced, the print time and material usage is shown as in the screenshots above. Press on the `Export G-code` button to save the sliced file to the USB drive that will be used with the printer.
+
+> [!NOTE]  
+> The following is wrong 
+
+> [!TIP]
+> Optional information to help a user be more successful.
+
+> [!IMPORTANT]  
+> Crucial information necessary for users to succeed.
+
+> [!WARNING]  
+> Critical content demanding immediate user attention due to potential risks.
+
+> [!CAUTION]
+> Negative potential consequences of an action. 
 
 ## Let's start printing!
 
