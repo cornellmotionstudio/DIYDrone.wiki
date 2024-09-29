@@ -1,6 +1,8 @@
 # 3D Printing on the Prusa Mini
 
-<img width="400" alt="Prusa Mini Image" src="https://github.com/user-attachments/assets/fdbcbe2d-5736-4abc-8c60-ce4804e8b881">
+<p align="center">
+  <img width="400" alt="Prusa Mini Image" src="https://github.com/user-attachments/assets/fdbcbe2d-5736-4abc-8c60-ce4804e8b881">
+</p>
 
 > [!NOTE]  
 > Highlights information that users should take into account, even when skimming.
@@ -23,7 +25,7 @@
 > The following instructions are written for MacOS, but have also been verified to work with Windows and Linux.
 
 __Step 1:__ Download [Prusa Slicer](https://www.prusa3d.com/page/prusaslicer_424/)
-> [!NOTE]  
+> [!IMPORTANT]  
 > When installing on a Windows machine, make sure to also install the drivers.
 
 __Step 2:__ Open Prusa Slicer: the `Prusa Slicer - Configuration Assistant` will pop up as shown below
@@ -88,6 +90,11 @@ __Step 2:__ Open Prusa Slicer: the `Prusa Slicer - Configuration Assistant` will
 Now that the Prusa Slicer is open, we can advance onto the next step:
 
 ## Prusa Slicer Steps:
+
+### From a `.STL` File:
+> [!TIP]
+> The `.STL` file format is a widely used 3D model format that represents the surface geometry of a three-dimensional object using a collection of triangular facets, but it does not include color, texture, or other model attributes.
+
 * __Step 1:__ Download .STL file you want to print
 * __Step 2:__ Select "Plater" (Top options bar) 
 ![Prusa Plater](https://github.com/cornellmotionstudio/DIYDrone/blob/master/figs/image05.png)
@@ -122,6 +129,44 @@ Now that the Prusa Slicer is open, we can advance onto the next step:
 
 * __Step 12:__ Select "Export G-Code" (Bottom right screen)
    * Export the G-Code to the Prusa Flash Drive 
+
+
+### From a `.3mf` file already designed for DIYDrone:
+
+> [!Note]
+> The `.3mf` files for DIYDrone can be found [here](https://github.com/cornellmotionstudio/DIYDrone/tree/master/frame/prusa_slicer_project).
+
+> [!Tip]
+> `.3mf` is a 3D printing file format that encapsulates all the necessary data to be able to print a 3D model (or collection of models), including geometry, colors, materials, and print settings, in a single, compressed package.
+
+<img width="800" alt="Screenshot 2024-09-28 at 7 40 48 PM" src="https://github.com/user-attachments/assets/1cd1c29f-c1df-4f6b-9c3a-3968fb5fd450">
+
+**Step 1:** Verify Prusa Slicer is open, your window should look similar to screenshot above. If it is not already open, open it. 
+ 
+<img width="400" alt="Screenshot 2024-09-28 at 7 44 09 PM" src="https://github.com/user-attachments/assets/c17e60b0-0bfe-4f1f-8f94-97d96f43402e">
+
+**Step 2:** With Prusa Slicer open, import the `.3mf` file by dragging the file from a file explorer window into the Prusa Slicer window. When printing the drone parts, select `Open as project`.
+
+> [!CAUTION]
+> Be sure that you are selecting the file for the correct nozzle diameter. In our case, the Prusa Mini in the Drone Squad has a 0.6mm nozzle installed on it, so import the `frame_0.6mm` or `guard_0.6mm` files. Failure to do so will result in failed prints and even damage to the printer itself.
+
+> [!Tip]
+> **Open as project** ensures that all the filament (material) and printer settings are already imported and applied in Prusa Slicer for the imported parts. 
+
+<img width="800" alt="Screenshot 2024-09-28 at 8 11 22 PM" src="https://github.com/user-attachments/assets/125df8b2-c612-4ea5-9dc3-8f08894ba4ea">
+
+<img width="800" alt="Screenshot 2024-09-28 at 7 55 20 PM" src="https://github.com/user-attachments/assets/f8bc2c58-0964-48d6-af90-383c29d13839">
+
+**Step 3:** Depending on the imported file (ducts or frame), the Prusa Slicer window should look like either of the screenshots above. These files are already optimized for printing, so no other steps are required apart from pressing the `Slice Now` button.
+
+> [!Tip]
+> **Slicing** is the process of converting a 3D model into horizontal layers and generating a G-code file that provides detailed instructions for the printer, including movement paths, extrusion amounts, temperatures, and speeds, enabling the printer to build the object layer by layer. 
+
+<img width="800" alt="Screenshot 2024-09-28 at 8 11 30 PM" src="https://github.com/user-attachments/assets/adef387b-537e-4b54-b5a4-4e4c82b28a96">
+
+<img width="800" alt="Screenshot 2024-09-28 at 8 09 21 PM" src="https://github.com/user-attachments/assets/70974343-f473-43f6-8ff3-e0af20b36997">
+
+**Step 4:** After the files are sliced, the print time and material usage is shown as in the screenshots above. Press on the `Export G-code` button to save the sliced file to the USB drive that will be used with the printer. 
 
 ## Let's start printing!
 
