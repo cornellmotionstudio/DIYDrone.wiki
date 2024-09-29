@@ -1,5 +1,3 @@
-# 3D Printing on the Prusa Mini
-
 <p align="center">
   <img width="400" alt="Prusa Mini Image" src="https://github.com/user-attachments/assets/fdbcbe2d-5736-4abc-8c60-ce4804e8b881">
 </p>
