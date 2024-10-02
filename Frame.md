@@ -1,5 +1,11 @@
 # 3D Printing the frame
 
+This is the frame you are gonna be printing. Files are ready for you and can be downloaded here. Follow steps from here to print
+
+>[!TIP]
+> more info here if you wanna know what's going on!
+
+
 <p align="center">
 <img width="600" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/MotionStudioCornell/JacksonDrone/assets/39002684/b619894c-2fd6-4080-b472-49205f318ff9">
 </p>
