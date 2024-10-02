@@ -9,7 +9,7 @@
 
 __Step 1:__ Download [Prusa Slicer](https://www.prusa3d.com/page/prusaslicer_424/)
 > [!IMPORTANT]  
-> When installing on a Windows machine, make sure to also install the drivers.
+> When installing on a Windows machine, make sure to also install the drivers from the installer pop-up menu.
 
 __Step 2:__ Open Prusa Slicer: the `Prusa Slicer - Configuration Assistant` will pop up as shown below
 
