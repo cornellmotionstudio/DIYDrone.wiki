@@ -75,6 +75,10 @@ Now that the Prusa Slicer is open, we can advance onto the next step:
 ## Prusa Slicer Steps:
 
 ### From a `.STL` File:
+
+> [!CAUTION]
+> Under Construction
+
 > [!TIP]
 > The `.STL` file format is a widely used 3D model format that represents the surface geometry of a three-dimensional object using a collection of triangular facets, but it does not include color, texture, or other model attributes.
 
@@ -151,22 +155,10 @@ Now that the Prusa Slicer is open, we can advance onto the next step:
 
 **Step 4:** After the files are sliced, the print time and material usage is shown as in the screenshots above. Press on the `Export G-code` button to save the sliced file to the USB drive that will be used with the printer.
 
-> [!NOTE]  
-> The following is wrong 
-
-> [!TIP]
-> Optional information to help a user be more successful.
-
-> [!IMPORTANT]  
-> Crucial information necessary for users to succeed.
-
-> [!WARNING]  
-> Critical content demanding immediate user attention due to potential risks.
+## Let's start printing!
 
 > [!CAUTION]
-> Negative potential consequences of an action. 
-
-## Let's start printing!
+> Under Construction
 
 * __Step 1:__ Insert flash drive (Back righthand side of the printer)
 * __Step 2:__ Select "Print" (push on the black button)
