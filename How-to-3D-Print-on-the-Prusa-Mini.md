@@ -2,6 +2,15 @@
   <img width="400" alt="Prusa Mini Image" src="https://github.com/user-attachments/assets/fdbcbe2d-5736-4abc-8c60-ce4804e8b881">
 </p>
 
+## Navigating this page
+
+* If you are setting up your 3D printer to use in different projects: [Prusa Software Setup](#prusa-software-setup)
+
+* If you have a CAD file and want to print it: [Prusa Slicing](#prusa-slicer-steps)
+
+* If you already have the slicer files (.gcode) ready: [Let's Start Printing](#lets-start-printing)
+
+
 ## Prusa Software Setup:
 
 > [!NOTE]  
