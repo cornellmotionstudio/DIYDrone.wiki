@@ -46,5 +46,5 @@ If the printer is turned off (the screen is dark), turn the printer on using the
 Place the USB drive into USB port of the printer, then the most recently loaded print job will pop up. Press `Print Now` to start the print.
 
 ## Resources:
-- The CAD files are available on as web-based CAD software "Onshape": [Link](https://cad.onshape.com/documents/d552e541a16f5df9d430ab8f/w/e23ab5aecdcf0e0d958a2afe/e/92d923af0c8ce04db8e9cf17)
+- The frame CAD files are available on Onshape: [Link](https://cad.onshape.com/documents/d552e541a16f5df9d430ab8f/w/e23ab5aecdcf0e0d958a2afe/e/92d923af0c8ce04db8e9cf17)
 - All of the Frame and Duct files of various states of preparedness (.STL, .3mf, .gcode) can be found in [this folder](https://github.com/cornellmotionstudio/DIYDrone/tree/master/frame) in the repository. 
