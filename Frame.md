@@ -3,7 +3,7 @@
 This is the frame you are gonna be printing. Files are ready for you and can be downloaded here. Follow steps from here to print
 
 >[!TIP]
-> more info here if you wanna know what's going on!
+> more info [here](https://github.com/cornellmotionstudio/DIYDrone/wiki/How-to-3D-Print-on-the-Prusa-Mini) if you wanna know what's going on!
 
 
 <p align="center">
