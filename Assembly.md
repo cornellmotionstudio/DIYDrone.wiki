@@ -16,6 +16,10 @@
 <img width="400" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/MotionStudioCornell/JacksonDrone/assets/39002684/b619894c-2fd6-4080-b472-49205f318ff9">
 </p>
 
+<p>
+<img width="400" alt="Screenshot 2024-10-22 at 08 24 19" src="https://github.com/user-attachments/assets/9b6116bd-8815-484b-9fbe-b96046f16978">
+</p>
+
 * Frame:
   * 1x Bottom Plate
   * 1x Top Plate
