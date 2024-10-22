@@ -1,5 +1,10 @@
 # 3D Printing the guards
 
+This are the guards that will be printing. Since each guard only covers two propellers, two ducts per drone are needed. Files are ready for you and can be downloaded here. Follow steps from here to print
+
+>[!TIP]
+> more info [here](https://github.com/cornellmotionstudio/DIYDrone/wiki/How-to-3D-Print-on-the-Prusa-Mini) if you wanna know what's going on!
+
 <img width="702" alt="Screenshot 2024-10-22 at 08 24 19" src="https://github.com/user-attachments/assets/9b6116bd-8815-484b-9fbe-b96046f16978">
 
 **Required Filament**:
