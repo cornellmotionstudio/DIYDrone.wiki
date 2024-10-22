@@ -1,6 +1,6 @@
 # 3D Printing the guards
 
-![Uploading Screenshot 2024-10-22 at 08.24.19.png…]()
+<img width="702" alt="Screenshot 2024-10-22 at 08 24 19" src="https://github.com/user-attachments/assets/9b6116bd-8815-484b-9fbe-b96046f16978">
 
 **Required Filament**:
 - TPU (thermoplastic polyurethane) 95A, [here's](https://www.amazon.com/Overture-Filament-Flexible-Consumables-Dimensional/dp/B07VBKDM74/ref=sr_1_4?crid=3MU1ONTIAOAJ&dib=eyJ2IjoiMSJ9.FpCSwxR4TyJ78JqBztFgvGWm3wp1rAm5lb2aPUZkoTCAW36GyJTsCt269j6yK0TDd8Ac50OQjaE65RwfVfiGl9t53lOlPgqY-mI4rtHEGAJ_-uAvvqClux2WUVBWJlOt8HYcq-SH61ch2UYPpJ6WYcnKwaInGK-iz__UT5HoXYupNfMH-Gb0ih__F7AakoKFTrpY5SWnPTIfxDd8qxw_DIVYHoC8OiSYmkjHj1E-oiw.fkAyY9pHDOtIwS7aSDJVRJELWKXUD_dBx05-EXy0Nsk&dib_tag=se&keywords=tpu%2B95a&qid=1726365597&sprefix=tpu%2B95%2Caps%2C128&sr=8-4&th=1) the one we used in particular.
