@@ -23,7 +23,11 @@ This is the frame you are going to be printing. Files are ready for you and can 
 
 ### Step 1: Download File to USB Drive for Printing
 
+Plug the USB drive from the printer into your computer.
+
 Download the file for the frame [here](https://github.com/cornellmotionstudio/DIYDrone/blob/master/frame/prusa_mini_gcode/frame_0.6mm_0.6n_0.3mm_PC_MINIIS_2h24m.bgcode), saving it directly to the USB Drive of the printer.
+
+Once the file is loaded onto the USB Drive, the USB drive can be safely ejected.
 
 >[!TIP]
 > This file was already sliced and is directly ready for printing.
