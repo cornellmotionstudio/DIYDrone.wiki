@@ -5,7 +5,6 @@ This is the frame you are going to be printing. Files are ready for you and can 
 >[!TIP]
 > more info [here](https://github.com/cornellmotionstudio/DIYDrone/wiki/How-to-3D-Print-on-the-Prusa-Mini) if you wanna know what's going on!
 
-
 <p align="center">
 <img width="600" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/MotionStudioCornell/JacksonDrone/assets/39002684/b619894c-2fd6-4080-b472-49205f318ff9">
 </p>
@@ -36,12 +35,16 @@ Once the file is loaded onto the USB Drive, the USB drive can be safely ejected.
 
 Ensure that the correct filament type **PC** is loaded into the printer by verifying the material that is currently on and feeding into the printer. If a material other than **PC** is loaded, reference the [following video](https://www.youtube.com/watch?v=HnPeZxVaX9o) to change filaments. 
 
-### Step 3: Starting Printing
+### Step 3: Ensuring the Correct Build Plate is Used
 
-Ensure that the correct build plate sheet is used (Prusa PEI Textured Build Surface).
+Ensure that the correct build platform is used by verifying that the following words are written on the build surface `Spring Steel Sheet`. If not, find the build platform that is the `Spring Steel Sheet` and remove the one that is there currently, and place the `Spring Steel Sheet` (It it attached with magnets).
 
-## .STL Files
-Unless you want to modify the original design, you can safely download the `.stl` files and 3d print them. They are in [this folder](https://github.com/MotionStudioCornell/DIYDrone/tree/master/frame).
+### Step 4: Starting Printing
 
-## CAD File
-The CAD files are available on as web-based CAD software "Onshape": [Link](https://cad.onshape.com/documents/d552e541a16f5df9d430ab8f/w/e23ab5aecdcf0e0d958a2afe/e/92d923af0c8ce04db8e9cf17)
+If the printer is turned off (the screen is dark), turn the printer on using the on switch at the back of the printer. Once the boot-up screen has finished loading please proceed to the next step.
+
+Place the USB drive into USB port of the printer, then the most recently loaded print job will pop up. Press `Print Now` to start the print.
+
+## Resources:
+- The CAD files are available on as web-based CAD software "Onshape": [Link](https://cad.onshape.com/documents/d552e541a16f5df9d430ab8f/w/e23ab5aecdcf0e0d958a2afe/e/92d923af0c8ce04db8e9cf17)
+- All of the Frame and Duct files of various states of preparedness (.STL, .3mf, .gcode) can be found in [this folder](https://github.com/cornellmotionstudio/DIYDrone/tree/master/frame) in the repository. 
