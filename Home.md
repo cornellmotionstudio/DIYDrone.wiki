@@ -11,5 +11,7 @@ Follow in-order to 3D print and assemble the hardware of the drone (everything n
 3. [Assembly Instructions](https://github.com/cornellmotionstudio/DIYDrone/wiki/Assembly)
 
 Next, here are the electrical assembly instructions depending on if you would like to build a Dylan, or a Jackson:
+- [Dylan](https://github.com/cornellmotionstudio/DylanDrone/wiki) or 
+- [Jackson](https://github.com/cornellmotionstudio/JacksonDronev2/wiki).
 
 
