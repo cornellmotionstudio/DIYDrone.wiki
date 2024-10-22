@@ -12,7 +12,7 @@
 ## Parts Used
 
 
-<p align="center">
+<p>
 <img width="400" alt="Screenshot 2024-06-17 at 9 23 20 PM" src="https://github.com/MotionStudioCornell/JacksonDrone/assets/39002684/b619894c-2fd6-4080-b472-49205f318ff9">
 </p>
 
