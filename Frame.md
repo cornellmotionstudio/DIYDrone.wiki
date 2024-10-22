@@ -1,6 +1,6 @@
 # 3D Printing the frame
 
-This is the frame you are gonna be printing. Files are ready for you and can be downloaded here. Follow steps from here to print
+This is the frame you are gonna be printing. Files are ready for you and can be downloaded [here](https://github.com/cornellmotionstudio/DIYDrone/blob/master/frame/prusa_mini_gcode/frame_0.6mm_0.6n_0.3mm_PC_MINIIS_2h24m.bgcode).
 
 >[!TIP]
 > more info [here](https://github.com/cornellmotionstudio/DIYDrone/wiki/How-to-3D-Print-on-the-Prusa-Mini) if you wanna know what's going on!
