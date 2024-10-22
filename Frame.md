@@ -37,7 +37,7 @@ Ensure that the correct filament type **PC** is loaded into the printer by verif
 
 ### Step 3: Ensuring the Correct Build Plate is Used
 
-Ensure that the correct build platform is used by verifying that the following words are written on the build surface `Spring Steel Sheet`. If not, find the build platform that is the `Spring Steel Sheet` and remove the one that is there currently, and place the `Spring Steel Sheet` (It it attached with magnets).
+Ensure that the correct build platform is used by verifying that the following words are written on the build surface `Spring Steel Sheet`. If not, find the build platform that is the `Spring Steel Sheet` and remove the one that is there currently, and place the `Spring Steel Sheet` (It is attached with magnets).
 
 ### Step 4: Starting Printing
 
