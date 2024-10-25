@@ -166,19 +166,7 @@ Now that the Prusa Slicer is open, we can advance onto the next step:
 
 ## Let's start printing!
 
-> [!CAUTION]
-> Under Construction
-
 * __Step 1:__ Insert flash drive (Back righthand side of the printer)
-* __Step 2:__ Select "Print" (push on the black button)
-* __Step 3:__ Select "Tune" (__EXAMPLE FOR PETG__)
-   * Scroll down (rotate the black button) to "Print Speed" 
-      * Press the black button and scroll to 85 then click the black button again
-   * Scroll down to "Nozzle" 
-      * Press the black button and scroll to 245 then click the black button again
-   * Scroll down to "Heatbed" 
-      * Press the black button and scroll to 90 then click the black button again
-   * Scroll to "Return" and click the black button
-* __Step 4:__ Watch the print for a little bit and make sure the filament is printing nicely and not getting too stringy or lifting any of the part as it prints.
-* __Step 5:__ (OPTIONAL) After the first full round of the part is put down you can go back to tune and change the print speed to 100 and turn the nozzle temp down to 135.
-* __Step 6:__ Remove the print and wipe off the plate with rubbing alcohol and a paper towel
+* __Step 2:__ Select "Print" after the USB detects the print(push on the black button)
+* __Step 3:__ Watch the print for a little bit and make sure the filament is printing nicely and not getting too stringy or lifting any of the part as it prints.
+* __Step 4:__ Remove the print and wipe off the plate with rubbing alcohol and a paper towel
