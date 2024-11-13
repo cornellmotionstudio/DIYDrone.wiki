@@ -11,7 +11,7 @@ Please install the latest version of all of the following software:
     - To update the ELRS transmitter and receiver to the latest version of the ELRS protocol
     - Be sure to download the version that matches your computer (`.exe` for Windows, `.dmg` for Mac)
 
-### Part 1: Updating the Controller Software
+### Updating the Controller Software
 
 __Step 1:__ Open EdgeTX Buddy. Keeping the radio controller turned off, plug in the USB-C cable into the top port.
 
@@ -25,7 +25,7 @@ __Step 3:__ On the second page, click on `Add new device` and wait for the conne
 
 __Step 4:__ Click `Start flashing` and wait for the updating process to finish. After the process is complete, unplug the radio from the computer.
 
-### Part 2: Updating the Drone Receiver ELRS
+### Updating the Drone Receiver ELRS
 
 I strongly recommend referencing this guide: https://www.expresslrs.org/software/updating/wifi-updating/
 
@@ -48,7 +48,7 @@ __Step 4:__ Once the connection is successful, a webpage will popup. If the webp
 
 __Step 5:__ Unplug the battery and then plug it back in, waiting another minute to connect to the receiver once more. Once connected, verify that the firmware version matches the one that was just flashed on it. If not, repeat Steps 1-4. Under `Binding Phrase`, type in the binding phrase you would like to use. In our case, we used `Dylan1` for Dylan 1 and `Dylan2` for Dylan 2. Also enable `Model Match`. Press the `Save Changes` button and the receiver will reboot. You can now disconnect power, and the receiver updating and configuration is now complete. 
 
-### Part 3: Updating the Controller Transmitter ELRS
+### Updating the Controller Transmitter ELRS
 
 I strongly recommend referencing this guide: https://www.expresslrs.org/quick-start/transmitters/rm-internal/
 
@@ -68,7 +68,7 @@ __Step 5:__ Enter the `ExpressLRS` menu again, and verify that the firmware vers
 
 __Step 6:__ Enable the WiFi once more with the `Enable WIFI option` and connect to it. Under `Binding Phrase` on the web page, type in the binding phrase you would like to use. In our case, we used `Dylan1` for Dylan 1 and `Dylan2` for Dylan 2. **It is important that the transmitter and receiver's binding phrases match**. Press the `Save Changes` button and the receiver will reboot. While still in the `ExpressLRS` menu, toggle the `Model Match` option to `ON`.
 
-### Part 4: Connection Check 
+### Connection Check 
 __Step 1:__ Plug your drone to battery and turn on the radio controller.
 
 __Step 2:__ Press the `SYS` key on your Radio (Older radios with only one Menu key will need to long-press the `Menu` key)
