@@ -1,6 +1,6 @@
 ### Hardware Required
 - 1x RadioMaster Controller (know the model name)
-- 1x Assembled drone with a receiver installed
+- 1x Assembled drone with a receiver installed **(take off propellors for now)**
 - 1x USB-C to USB-A or USB-C to USB-C depending on the needs of your computer
 
 ### Software Required
