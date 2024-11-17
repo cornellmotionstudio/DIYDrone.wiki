@@ -20,7 +20,8 @@ __Step 2:__ Select the latest firmware version and then under the radio model, s
 > [!NOTE]   
 > Check which firmware version is in your radio controller and write it down to [check for compatibility](https://www.expresslrs.org/quick-start/binding/#compatibility-check). Refer to [radio controller firmware](https://www.expresslrs.org/quick-start/transmitters/firmware-version/) and [receiver firmware](https://www.expresslrs.org/quick-start/receivers/firmware-version/) version documentation to check.
 
-__Step 3:__ On the second page, click on `Add new device` and wait for the connection selection pop up. Unplug and replug the USB to your controller to see which device to select. In this example, `STM32 BOOTLOADER` was the radio controller. This may not always be the case however. ![controller-software3](https://github.com/user-attachments/assets/03b1f741-bd91-4bfd-ab89-ea3b0fa98388)
+__Step 3:__ On the second page, click on `Add new device` and wait for the connection selection pop up. Unplug and replug the USB to your controller to see which device to select. In this example, `STM32 BOOTLOADER` was the radio controller. This may not always be the case however. 
+![controller-software3](https://github.com/user-attachments/assets/03b1f741-bd91-4bfd-ab89-ea3b0fa98388)
 - If the device does not pop up in the list, there may be a driver issue. If possible, please try to flash using another computer or browser.
 
 __Step 4:__ Click `Start flashing` and wait for the updating process to finish. After the process is complete, unplug the radio from the computer.
