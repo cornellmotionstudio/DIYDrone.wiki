@@ -41,8 +41,6 @@
 
 ## Frame Assembly
 
-The following documentation is to help with the building of the Jackson V2 frame.
-
 __Step 1:__ Attach the guard extender (with the extruding piece sticking up & pointing in line with the frame)
 
 
