@@ -1,7 +1,5 @@
 Welcome to the DIYDrones wiki!
 
-This is the starting point for building one of our Motion Studio drones.
-
 ## Contents
 
 ### Mechanical Hardware
