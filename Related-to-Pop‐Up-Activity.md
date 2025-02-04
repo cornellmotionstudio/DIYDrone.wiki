@@ -10,11 +10,12 @@ Get the students to build something that produces a measurable, satisfactory res
 - Learn overall drone system functioning, assembly, soldering, and software setup.  
 - Connect quadcopter dynamics to MAE concepts.  
 
-
-### Target Audience
-
-Mostly underclassmen **MAE students**. 
-- No prior knowledge related to any of the concepts related to this Pop-Up     
+### Things to Prioritize for the Pop-Ups:
+- Make the activity robust: Reduce failure points and streamline steps
+  - For Ex: Dedicated computer for flashing Betaflight to prevent software setup delays
+- Time constraints: With only a month available, prioritize existing resources and avoid creating unnecessary components
+- Minimize complexity: Use pre-made materials where possible
+- Optimize for the target audience: Assume no prior knowledge but leverage MAE-related concepts where relevant 
 
 
 ### Jackson or Dylan?
