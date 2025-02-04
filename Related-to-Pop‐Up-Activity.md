@@ -1,36 +1,42 @@
-# Quadcopter Pop-Up Workshop  
+# Quadcopter Pop-Up Workshop Ideas
 
-## 1. Workshop Goals  
+## Workshop Goals  
 **Main Goal**  
-- Get students flying a quadcopter or running a simulation by the end of the session.  
+
+Get the students to build something that produces a measurable, satisfactory result. In our case, this is assembling either a **Dylan**, or a **Jackson** and flashing it with flight software. Then, the students can test out their drone using a 3D gimbal, or even fly it under our supervision depending on the number of students.
+
 
 **Secondary Goals**  
 - Learn basic assembly, soldering, and software setup.  
 - Connect quadcopter dynamics to MAE concepts.  
 
----
 
-## 2. Who is This For?  
-### **Target Audience**  
-- Mostly **MAE students** with little/no drone experience.  
+## Who is This For?  
+**Target Audience**  
+- Mostly underclassmen **MAE students**.
 
-### **Assumptions**  
-- No prior knowledge of drones.  
-- Some familiarity with engineering concepts.  
+**Assumptions**  
+- No prior knowledge related to any of the concepts related to this Pop-Up     
 
-### **Approach**  
-- Hands-on learning with guided troubleshooting.  
 
----
+## Jackson or Dylan?
+
+Since they are virtually identical hardware-wise except for the Pi Pico, it does not really matter which one. 
 
 ## 3. Workshop Overview (Agenda)  
 - **Part 1:** Frame Assembly & Electronics  
 - **Part 2:** Software Setup & Flight Testing  
 - **Troubleshooting & Q&A**  
 
----
 
-# **PART 1: ASSEMBLY & ELECTRONICS**  
+# Proposed Activity 1: Drone Assembly 
+
+**Objectives of this activity:**
+- Get students to actually build a drone
+
+**End result**
+- 
+
 
 ## 4. Frame Assembly  
 - **Pre-prepared 3D printed frames.**  
@@ -48,7 +54,7 @@
 
 ---
 
-# **PART 2: SOFTWARE SETUP & FLIGHT**  
+# Proposed Activity 2: Betaflight configuration
 
 ## 6. Setting Up Betaflight  
 - **Quick overview of quadcopter aerodynamics.**  
