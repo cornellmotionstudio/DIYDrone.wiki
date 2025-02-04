@@ -1,13 +1,10 @@
 # Quadcopter Pop-Up Workshop  
-## Hands-on Drone Assembly & Flight Experience  
-
----
 
 ## 1. Workshop Goals  
-### **Main Goal**  
+**Main Goal**  
 - Get students flying a quadcopter or running a simulation by the end of the session.  
 
-### **Secondary Goals**  
+**Secondary Goals**  
 - Learn basic assembly, soldering, and software setup.  
 - Connect quadcopter dynamics to MAE concepts.  
 
