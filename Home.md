@@ -10,3 +10,11 @@ Follow in-order to 3D print and assemble the hardware of the drone (everything n
 2. [3D Printing the Guards](https://github.com/cornellmotionstudio/DIYDrone/wiki/Guards)
 3. [Assembly Instructions](https://github.com/cornellmotionstudio/DIYDrone/wiki/Assembly)
 
+### Making a Pop-Up Activity
+
+> Not a part of the assembly guide, but rather for the stakeholders of the drone squad
+
+For this we've created a [wiki page]() for the Pop-Up Activity
+
+
+
